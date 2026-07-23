@@ -46,7 +46,7 @@ netflix-clone/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/netflix-clone.git
+git clone https://github.com/yourusername/netflix.git
 ```
 
 ### Navigate to the project
