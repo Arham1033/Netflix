@@ -1,36 +1,112 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🎬 Netflix Homepage Clone
 
-## Getting Started
+A simple Netflix homepage clone built with **Next.js**. This project recreates the landing page of Netflix using modern frontend development techniques and responsive design.
 
-First, run the development server:
+The project was created as a learning exercise to practice Next.js fundamentals, component-based development, and responsive UI design.
+
+---
+
+## ✨ Features
+
+- 🎥 Netflix-inspired homepage
+- 📱 Responsive layout
+- 🎨 Modern dark-themed design
+- 🖼️ Hero banner section
+- 🎬 Movie and TV show rows
+- ⚡ Fast performance with Next.js
+- 🧩 Reusable React components
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- Next.js
+- React.js
+- JavaScript
+- CSS
+
+---
+
+## 📁 Project Structure
+
+```
+netflix-clone/
+│
+├── app/
+├── public/
+├── package.json
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/yourusername/netflix-clone.git
+```
+
+### Navigate to the project
+
+```bash
+cd netflix-clone
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser and visit:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🎨 Homepage Sections
 
-To learn more about Next.js, take a look at the following resources:
+- 🏠 Navigation Bar
+- 🎬 Hero Banner
+- 🎞️ Featured Content
+- 📺 Movie Rows
+- 📱 Responsive Layout
+- 🎨 Netflix-inspired Styling
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎯 Learning Objectives
 
-## Deploy on Vercel
+This project helped me practice:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Next.js fundamentals
+- React components
+- Responsive web design
+- CSS layouts
+- UI cloning
+- Component reusability
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## 👨🏻‍💻 Author
+
+**Muhammad Arham**
+
+BS Artificial Intelligence Student
+
+---
+
+## 📄 License
+
+This project was created for educational and portfolio purposes.
+
+This project is **not affiliated with, endorsed by, or associated with Netflix**. Netflix and its trademarks are the property of Netflix, Inc.
